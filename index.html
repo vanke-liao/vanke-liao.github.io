@@ -298,6 +298,29 @@
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
         }
+
+        /* 智斗场样式 */
+        .wits-policy .policy-header {
+            background: linear-gradient(135deg, #b8860b 0%, #f0c14b 100%);
+        }
+        .wits-policy .policy-content h2 {
+            color: #b8860b;
+            border-bottom: 2px solid #b8860b;
+        }
+        .wits-policy .policy-content h3 {
+            color: #b8860b;
+        }
+        .wits-policy .contact-box {
+            background: #fff8e8;
+            border-left: 4px solid #d4a017;
+        }
+        .wits-policy .highlight-box {
+            background: #fff8e8;
+            border-left: 4px solid #d4a017;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
         
         /* 响应式设计 */
         @media (max-width: 768px) {
@@ -362,6 +385,9 @@
             </button>
             <button class="tab-button" onclick="switchTab('snore')">
                 🌙 鼾音
+            </button>
+            <button class="tab-button" onclick="switchTab('witsarena')">
+                智斗场
             </button>
         </div>
         
@@ -1101,31 +1127,161 @@
                 </div>
             </div>
         </div>
+
+        <!-- 智斗场内容 -->
+        <div id="witsarena" class="tab-content">
+            <div class="policy-section wits-policy">
+                <div class="policy-header">
+                    <h2>智斗场用户协议</h2>
+                    <div class="policy-date">
+                        <strong>更新日期：2026年12月10日</strong><br>
+                        <strong>生效日期：2026年12月10日</strong>
+                    </div>
+                </div>
+
+                <div class="policy-content">
+                    <p>欢迎使用「智斗场」（WitsArena，以下简称「本应用」）。请您在使用前仔细阅读并理解本协议。一旦您开始使用本应用，即视为您已阅读并同意本协议和《隐私政策》的全部内容。</p>
+
+                    <div class="highlight-box">
+                        <p><strong>温馨提示：</strong>如果你未满 14 周岁，请在监护人同意和指导下使用。积分和段位只用于本应用内的等级和排行，不是货币、奖品或财产。</p>
+                    </div>
+
+                    <h2>一、协议范围</h2>
+                    <p>智斗场提供脑力练习、真人对战、积分段位和排行榜。你开始使用，即表示你已阅读并同意本协议和《隐私政策》。如果你未满 14 周岁，请在监护人同意和指导下使用。</p>
+
+                    <h2>二、账号</h2>
+                    <p>玩家名和昵称是对局中的公开称呼，请不要使用真实姓名、手机号、住址或其他可以直接联系到你的信息，也不要冒用他人。密码由你自行保管。当前版本不要求绑定手机号。</p>
+
+                    <h2>三、公平对战</h2>
+                    <p>请独立完成对局。不要使用脚本、外挂、多开或其他方式伪造成绩、重复结算或串通刷分。我们发现异常时，可以限制开桌、取消异常积分，或停用账号。</p>
+
+                    <h2>四、积分与段位</h2>
+                    <p>智斗积分和段位由服务端按公开规则结算，只用于本应用内的等级和排行。积分不是货币、奖品或财产，不能转让、交易或提现。友谊局不计智斗积分。每日胜场正向加分有上限。</p>
+
+                    <h2>五、你提交的内容</h2>
+                    <p>昵称不得含有违法、侵权、辱骂、广告，或不适宜未成年人的内容。我们可能拒绝或重置违规昵称。</p>
+
+                    <h2>六、服务现状</h2>
+                    <p>对局依赖网络。断线、维护或对手离开都可能影响一局的结果。题目由固定规则生成，或在开启题目生成服务时由模型生成后再做规则校验。我们不保证每一题都没有差错，也不保证服务不中断。</p>
+
+                    <h2>七、协议变更</h2>
+                    <p>我们可能更新本协议。更新后的文本会在应用内提供。你在更新后继续使用，视为接受更新。若你不同意，请停止使用并注销账号。</p>
+                </div>
+
+                <div class="policy-header" style="margin-top: 48px;">
+                    <h2>智斗场隐私政策</h2>
+                    <div class="policy-date">
+                        <strong>更新日期：2026年12月10日</strong><br>
+                        <strong>生效日期：2026年12月10日</strong>
+                    </div>
+                </div>
+
+                <div class="policy-content">
+                    <p>「智斗场」（WitsArena，以下简称「本应用」）重视您的隐私。本政策说明我们如何处理与您相关的信息。请您在使用本应用前，仔细阅读并充分理解本隐私政策。</p>
+
+                    <div class="highlight-box">
+                        <p><strong>重要提示：</strong>当前版本不要求你提供手机号、身份证号、真实姓名、通讯录、相册、精确位置或生物识别信息。本应用不接入广告，也不提供付费项目。</p>
+                    </div>
+
+                    <h2>一、我们不收集的信息</h2>
+                    <p>当前版本不要求你提供手机号、身份证号、真实姓名、通讯录、相册、精确位置或生物识别信息。本应用不接入广告，也不提供付费项目。</p>
+
+                    <h2>二、你主动提供的信息</h2>
+                    <p>注册和使用时，我们保存玩家名、昵称，以及你选择设置的密码。密码只保存不可还原的摘要，不保存明文。</p>
+
+                    <h2>三、自动产生的信息</h2>
+                    <p>为了登录和防止同一设备或同一网络互刷积分，我们保存设备编号、系统平台、应用版本、登录会话，以及网络地址的单向摘要。应用内不展示你的网络地址。对局过程中保存座位、准备状态、出招或答题、胜负、积分流水和段位。</p>
+
+                    <h2>四、练习进度</h2>
+                    <p>单机练习进度会先保存在这台设备上；登录后会以最高星级和最佳成绩合并同步到账号。音效和家长模式等偏好仍只保存在本机。</p>
+
+                    <h2>五、对局提醒</h2>
+                    <p>打开「对局提醒」后，iOS 和 Android 会向系统申请通知权限。你离开应用时，本机通知会提示对手入座、对局开始、轮到你和结算结果。通知在这台设备上生成，不上传推送标识，也不经过远程推送服务。微信小程序不能发送系统通知栏消息。关闭开关后不再提示。</p>
+
+                    <h2>六、后台连接</h2>
+                    <p>Android 应用进入后台后，会显示一条「正在保持对局连接」的通知，用来继续维持对局网络。回到应用后这条通知会消失。这项能力使用前台服务和网络权限，不额外收集位置或其他设备信息。iOS 会在系统允许的后台时间内继续收发对局消息，回到前台后检查连接，并在需要时重连。微信小程序的后台网络由微信管理。</p>
+
+                    <h2>七、使用目的</h2>
+                    <p>上述信息用于创建和验证账号、进行对战、计算积分和排行、发现异常对局、保护账号安全，以及排查故障。我们不把这些信息用于广告，也不出售个人信息。</p>
+
+                    <h2>八、谁能看到</h2>
+                    <p>排行榜和对局座位会展示玩家名或昵称、积分和段位。密码、设备编号和网络摘要不会公开展示。</p>
+
+                    <h2>九、题目生成</h2>
+                    <p>开启题目生成服务时，我们只向该服务发送玩法、难度和随机种子，不发送玩家名、账号、设备编号或登录凭证。生成结果先经过规则校验，未通过则改用本地规则出题。</p>
+
+                    <h2>十、委托处理</h2>
+                    <p>账号和对战数据保存在我们使用的服务器、数据库和缓存中，以便提供在线对局。除运行服务所必需的处理方外，我们不向他人提供你的个人信息。法律法规要求披露的除外。</p>
+
+                    <h2>十一、保存期限</h2>
+                    <p>登录会话最长保留 30 天，你也可以随时退出登录使其失效。注销后，我们删除密码和该账号的设备记录，并停止使用原玩家名。已经形成的对战记录和积分流水可能继续保留，用于成绩核对和排行一致，但身份会显示为「已注销」。</p>
+
+                    <h2>十二、你的权利</h2>
+                    <p>你可以在应用内修改昵称、退出登录，或按文末说明注销账号。如需查询其他个人信息，请通过应用商店或小程序详情页公示的开发者客服入口联系。我们会在合理期限内处理；法律另有期限的，从其规定。</p>
+
+                    <h2>十三、未成年人</h2>
+                    <p>未满 14 周岁的未成年人应在监护人阅读本政策并同意后使用。我们不单独向儿童收集真实姓名、手机号、住址、照片或精确位置。排行榜只展示玩家名或昵称、积分和段位，不展示联系方式。监护人可以通过应用内的注销功能，或通过开发者客服入口，要求停止使用并注销未成年人的账号。</p>
+
+                    <h2>十四、注销账号</h2>
+                    <p>注销后，玩家名和昵称改为「已注销」，密码和设备记录被删除，当前登录立即失效。对战记录和积分流水保留用于核对，但不再展示原来的身份。本机练习进度不会自动清除。已设置密码时请填写密码。此操作不能撤销。</p>
+
+                    <h2>十五、联系我们</h2>
+                    <p>联系渠道以你下载本应用的应用商店，或微信小程序详情页公示的开发者信息为准。请通过该入口联系运营者。本文不另列未经公示的公司地址或邮箱。</p>
+                    <p style="margin-top: 20px;">
+                        <a href="/witsarenaUserAgreement.html" style="color: #b8860b; text-decoration: none; margin-right: 16px;">查看完整用户协议</a>
+                        <a href="/witsarenaPrivacyPolicy.html" style="color: #b8860b; text-decoration: none;">查看完整隐私政策</a>
+                    </p>
+                    <p style="margin-top: 20px;"><strong>感谢您对智斗场的信任！</strong></p>
+
+                    <div class="contact-box">
+                        <h3>备案与联系</h3>
+                        <p>ICP备案号：<a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank" rel="noopener noreferrer" style="color: #b8860b;">湘ICP备2025109344号-6A</a></p>
+                        <p style="margin-top: 10px;">如对本协议或隐私政策有疑问，请通过应用商店或微信小程序详情页公示的开发者联系方式与我们沟通。</p>
+                        <p style="margin-top: 15px;"><strong>感谢您使用智斗场！</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
     
     <script>
         function switchTab(tabName) {
-            // 隐藏所有标签内容
             const contents = document.querySelectorAll('.tab-content');
             contents.forEach(content => {
                 content.classList.remove('active');
             });
-            
-            // 移除所有按钮的active类
+
             const buttons = document.querySelectorAll('.tab-button');
             buttons.forEach(button => {
                 button.classList.remove('active');
             });
-            
-            // 显示选中的标签内容
-            document.getElementById(tabName).classList.add('active');
-            
-            // 激活对应的按钮
-            event.target.classList.add('active');
-            
-            // 滚动到顶部
-            document.getElementById(tabName).scrollTop = 0;
+
+            const panel = document.getElementById(tabName);
+            if (!panel) return;
+            panel.classList.add('active');
+
+            const button = Array.from(buttons).find(item => item.getAttribute('onclick') === "switchTab('" + tabName + "')");
+            if (button) {
+                button.classList.add('active');
+                const tabs = document.querySelector('.tabs');
+                if (tabs) {
+                    const left = button.offsetLeft - (tabs.clientWidth - button.offsetWidth) / 2;
+                    tabs.scrollLeft = Math.max(0, left);
+                }
+            }
+
+            panel.scrollTop = 0;
+            if (location.hash !== '#' + tabName) {
+                history.replaceState(null, '', '#' + tabName);
+            }
         }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const tab = location.hash.replace('#', '');
+            if (tab && document.getElementById(tab)) {
+                switchTab(tab);
+            }
+        });
     </script>
 </body>
 </html>
